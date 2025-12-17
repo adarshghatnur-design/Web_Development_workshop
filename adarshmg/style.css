@@ -1,0 +1,22 @@
+h1{
+    background-color: yellow;
+    color: red;
+    text-align: center;
+    font-family: cursive;
+    font-size: 88px;
+    font-weight: bolder;
+    border:5px dotted black;
+    border-radius:54%;
+    padding:55px;
+    margin-top: 15px;
+    margin-left: 50px;
+    margin-right: 55px;
+    margin-bottom: 30px;
+    background-image: url("toxic.webp");
+}
+h1:hover{
+    color:brown;
+}
+h1:active{
+    color:blue;
+}
